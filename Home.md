@@ -5,8 +5,8 @@
 This repository serves as a comprehensive guide to key topics in modern software development, including **Containerization**, **Virtualization**, and **Kernels**. We'll explore how each of these technologies functions and how they play a critical role in the software development process. Whether you're new to development or looking to expand your
 
 ## Guides  
-- [Containerization Guide](https://github.com/cr432/is373/wiki/Containerization)  
+- [Containerization Guide](https://github.com/cr432/is373guide/wiki/Containerization)  
   
-- [Kernel Guide](https://github.com/cr432/is373/wiki/Kernel)  
+- [Kernel Guide](https://github.com/cr432/is373guide/wiki/Kernel)  
   
-- [Virtualization Guide](https://github.com/cr432/is373/wiki/Virtualization)
+- [Virtualization Guide](https://github.com/cr432/is373guide/wiki/Virtualization)
