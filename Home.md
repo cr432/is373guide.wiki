@@ -12,3 +12,5 @@ This repository serves as a comprehensive guide to key topics in modern software
 - [Virtualization Guide](https://github.com/cr432/is373guide/wiki/Virtualization)
 
 - [Docker & Kubernetes Guide](https://github.com/cr432/is373guide/wiki/Docker-vs-Kubernetes)
+
+- [WSL2](https://github.com/cr432/is373guide/wiki/WSL2)
