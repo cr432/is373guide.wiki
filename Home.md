@@ -16,3 +16,5 @@ This repository serves as a comprehensive guide to key topics in modern software
 - [WSL2](https://github.com/cr432/is373guide/wiki/WSL2)
 
 - [VirtualBox](https://github.com/cr432/is373guide/wiki/VirtualBox)
+
+- [Twelve Factor App](https://github.com/cr432/is373guide/wiki/Twelve-Factor-App)
