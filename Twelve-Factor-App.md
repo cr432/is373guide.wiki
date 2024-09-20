@@ -82,8 +82,3 @@ The Twelve-Factor App methodology is essential for ensuring that software-as-a-s
 
 - **Explanation**: Administrative tasks (like database migrations or scripts) should be run as one-off processes in the same environment as the app itself. These should not be part of the long-running app processes.
 - **Benefit**: This ensures that admin tasks run in the same context as production, reducing discrepancies and potential issues.
-
-## Conclusion
-
-The Twelve-Factor App methodology is a set of guidelines that, when followed, ensure that modern web apps are well-suited for deployment and scaling in cloud environments. The principles encourage automation, separation of concerns, and scalability, making it a powerful framework for developing robust software-as-a-service applications.
-"""
