@@ -21,4 +21,6 @@ This repository serves as a comprehensive guide to key topics in modern software
 
 - [Monitoring & Logging](https://github.com/cr432/is373guide/wiki/Monitoring-&-Logging)
 
+- [Version Control](https://github.com/cr432/is373guide/wiki/Version-Control-Systems-(Git))
+
 -
