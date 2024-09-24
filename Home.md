@@ -18,3 +18,7 @@ This repository serves as a comprehensive guide to key topics in modern software
 - [VirtualBox](https://github.com/cr432/is373guide/wiki/VirtualBox)
 
 - [Twelve Factor App](https://github.com/cr432/is373guide/wiki/Twelve-Factor-App)
+
+- [Monitoring & Logging](https://github.com/cr432/is373guide/wiki/Monitoring-&-Logging)
+
+-
