@@ -23,4 +23,4 @@ This repository serves as a comprehensive guide to key topics in modern software
 
 - [Version Control](https://github.com/cr432/is373guide/wiki/Version-Control-Systems-(Git))
 
--
+- [CI/CD](https://github.com/cr432/is373guide/wiki/CI-CD)
