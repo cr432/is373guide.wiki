@@ -1,6 +1,5 @@
 # Initiative:  
-**User Account Management**  
-**Goal:** To allow users to create accounts, log in, and securely manage their profiles, including the ability to register, log in, reset passwords, and update profile information.  
+As a user I can to create an account, log in, and securely manage my profiles, including my ability to register, log in, reset passwords, and update profile information.  
 
 ## Epics:  
 - **Epic 1:** User Registration  
